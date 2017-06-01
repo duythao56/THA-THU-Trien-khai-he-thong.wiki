@@ -20,11 +20,18 @@
 	+ B3: Khi đã chọn đủ những sản phẩm muốn mua, click vào giỏ hàng hiện ở góc trên bên phải màn hình để kiểm tra và tùy chỉnh những gì đã chọn
 	+ B4: Vào giỏ hàng để điền thông tin cá nhân cũng như thông tin giao hàng và các thông tin cần để thanh toán (nếu chưa đăng nhập). Nếu đã đăng nhập chỉ cần xác nhận
 
+ #### Hình ảnh giỏ hàng
+![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/showcart.png)
+ #### Hình ảnh phía trong giỏ hàng ( Check out)
+![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/checkout.png)
+#### Hình ảnh để lại thông tin giao hàng (nếu chưa đăng ký hoặc chưa đăng nhập)
+![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/deliveryinfo.png)
+
 - ### Đăng ký
 	+ B1: Vào thanh top-bar phía trên đỉnh màn hình chọn phần Sign Up
 	+ B2: Điền thông tin cá nhân hợp lệ và theo yêu cầu mà form đưa ra
 	+ B3: Đăng ký thành công
-+ #### Sign Up
+ #### Sign Up
 ![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/register.png)
 
 - ### Đăng nhập
@@ -32,7 +39,7 @@
 	+ B2: Điền thông tin cá nhân hợp lệ và theo yêu cầu mà form đưa ra
 	+ B3: Đăng nhập thành công trang web sẽ lưu thông tin của bạn khi bạn đăng ký trước đó, bạn không cần phải điền các thông tin yêu cầu khi đặt hàng và bạn có cơ hội nhận quà khuyến mãi khi tích đủ điểm,... 
 
-+ #### Log In
+ #### Log In
 ![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/login.png)
 
 - ### Liên hệ : Phần liên hệ có để lại email, số điện thoại cũng như địa chỉ để khách hàng có thể liên hệ trực tiếp cũng như gián tiếp đến chúng tôi
