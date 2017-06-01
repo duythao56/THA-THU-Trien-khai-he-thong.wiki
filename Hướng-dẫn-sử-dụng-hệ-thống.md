@@ -1,6 +1,6 @@
 # Hướng dẫn sử dụng web bán hàng
 ## Hệ thống cho khách hàng 
--### Truy cập vào địa chỉ trang web sẽ hiện lên trang chủ bao gồm 
+- ### Truy cập vào địa chỉ trang web sẽ hiện lên trang chủ bao gồm 
 	+ Thanh top-bar với các đường dẫn đến trang đăng nhập, đăng ký, giỏ hàng của bạn cũng như thông tin của bạn (nếu bạn đã đăng nhập) nằm ở phần đỉnh trang web
 	+ Khung tìm kiếm chung để tìm kiếm toàn bộ trang web nằm ở phần đầu trang web
 	+ Thanh menu bao gồm các thể loại cũng như nhãn hiệu về giày (vd: Giày nam, giày nữ,... Nhãn hiệu adidas, nike, ...) phần đầu trang web
@@ -21,14 +21,19 @@
 	+ B4: Vào giỏ hàng để điền thông tin cá nhân cũng như thông tin giao hàng và các thông tin cần để thanh toán (nếu chưa đăng nhập). Nếu đã đăng nhập chỉ cần xác nhận
 
 - ### Đăng ký
-	+ B1: Vào thanh top-bar phía trên đỉnh màn hình chọn phần Sign In
+	+ B1: Vào thanh top-bar phía trên đỉnh màn hình chọn phần Sign Up
 	+ B2: Điền thông tin cá nhân hợp lệ và theo yêu cầu mà form đưa ra
 	+ B3: Đăng ký thành công
++ #### Sign Up
+![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/register.png)
 
 - ### Đăng nhập
 	+ B1: Vào thanh top-bar phía trên đỉnh màn hình chọn phần Log In
 	+ B2: Điền thông tin cá nhân hợp lệ và theo yêu cầu mà form đưa ra
 	+ B3: Đăng nhập thành công trang web sẽ lưu thông tin của bạn khi bạn đăng ký trước đó, bạn không cần phải điền các thông tin yêu cầu khi đặt hàng và bạn có cơ hội nhận quà khuyến mãi khi tích đủ điểm,... 
+
++ #### Log In
+![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/login.png)
 
 - ### Liên hệ : Phần liên hệ có để lại email, số điện thoại cũng như địa chỉ để khách hàng có thể liên hệ trực tiếp cũng như gián tiếp đến chúng tôi
 
@@ -40,4 +45,4 @@
 	+ B1: Vào mục thêm sản phẩm
 	+ B2: Chọn thể loại, chọn nhãn hiệu, điền tên sản phẩm, chọn giá, chọn khuyến mãi, upload hình ảnh, chọn size, chọn màu,...
 	+ B3: Thêm sản phẩm thành công
-- ###Tùy chỉnh sản phẩm
+- ### Tùy chỉnh sản phẩm
