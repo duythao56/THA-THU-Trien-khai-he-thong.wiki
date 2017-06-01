@@ -15,21 +15,20 @@
 ![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/footer.png)
 
 - Chọn mua hàng
-	B1: Vào thanh menu chọn thể loại bạn muốn mua (VD: giày adidas cho nam) sẽ hiện ra các sản phẩm của thể loại đó
-	B2: Bạn chọn sản phẩm muốn mua (chọn số lượng, size,...) sau đó cho sản phẩm đó vào giỏ hàng
-	B3: Khi đã chọn đủ những sản phẩm muốn mua, click vào giỏ hàng hiện ở góc trên bên phải màn hình để kiểm tra và tùy chỉnh những gì đã chọn
-	B4: Vào giỏ hàng để điền thông tin cá nhân cũng như thông tin giao hàng và các thông tin cần để thanh toán (nếu chưa đăng nhập). Nếu đã đăng nhập chỉ cần xác nhận
+	+ B1: Vào thanh menu chọn thể loại bạn muốn mua (VD: giày adidas cho nam) sẽ hiện ra các sản phẩm của thể loại đó
+	+ B2: Bạn chọn sản phẩm muốn mua (chọn số lượng, size,...) sau đó cho sản phẩm đó vào giỏ hàng
+	+ B3: Khi đã chọn đủ những sản phẩm muốn mua, click vào giỏ hàng hiện ở góc trên bên phải màn hình để kiểm tra và tùy chỉnh những gì đã chọn
+	+ B4: Vào giỏ hàng để điền thông tin cá nhân cũng như thông tin giao hàng và các thông tin cần để thanh toán (nếu chưa đăng nhập). Nếu đã đăng nhập chỉ cần xác nhận
 
 - Đăng ký
-	B1: Vào thanh top-bar phía trên đỉnh màn hình chọn phần Sign In
-	B2: Điền thông tin cá nhân hợp lệ và theo yêu cầu mà form đưa ra
-	B3: Đăng ký thành công
+	+ B1: Vào thanh top-bar phía trên đỉnh màn hình chọn phần Sign In
+	+ B2: Điền thông tin cá nhân hợp lệ và theo yêu cầu mà form đưa ra
+	+ B3: Đăng ký thành công
 
 - Đăng nhập
-	B1: Vào thanh top-bar phía trên đỉnh màn hình chọn phần Log In
-	B2: Điền thông tin cá nhân hợp lệ và theo yêu cầu mà form đưa ra
-	B3: Đăng nhập thành công trang web sẽ lưu thông tin của bạn khi bạn đăng ký trước đó, bạn không cần phải điền các thông tin yêu cầu khi đặt hàng
-	    và bạn có cơ hội nhận quà khuyến mãi khi tích đủ điểm,... 
+	+ B1: Vào thanh top-bar phía trên đỉnh màn hình chọn phần Log In
+	+ B2: Điền thông tin cá nhân hợp lệ và theo yêu cầu mà form đưa ra
+	+ B3: Đăng nhập thành công trang web sẽ lưu thông tin của bạn khi bạn đăng ký trước đó, bạn không cần phải điền các thông tin yêu cầu khi đặt hàng và bạn có cơ hội nhận quà khuyến mãi khi tích đủ điểm,... 
 
 - Liên hệ : Phần liên hệ có để lại email, số điện thoại cũng như địa chỉ để khách hàng có thể liên hệ trực tiếp cũng như gián tiếp đến chúng tôi
 
@@ -38,7 +37,7 @@
 - Nhận thông tin đặt hàng từ khách hàng
 - Nhận thông tin liên hệ từ khách hàng
 - Thêm sản phẩm 
-	B1: Vào mục thêm sản phẩm
-	B2: Chọn thể loại, chọn nhãn hiệu, điền tên sản phẩm, chọn giá, chọn khuyến mãi, upload hình ảnh, chọn size, chọn màu,...
-	B3: Thêm sản phẩm thành công
+	+ B1: Vào mục thêm sản phẩm
+	+ B2: Chọn thể loại, chọn nhãn hiệu, điền tên sản phẩm, chọn giá, chọn khuyến mãi, upload hình ảnh, chọn size, chọn màu,...
+	+ B3: Thêm sản phẩm thành công
 - Tùy chỉnh sản phẩm
