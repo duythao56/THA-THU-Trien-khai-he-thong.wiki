@@ -7,11 +7,11 @@
 	+ Slide + hình ảnh giới thiệu các sản phẩm của các nhãn hiệu nổi bật đang nổi nằm ở phần nội dung
 	+ Các sản phẩm mới release nằm ở phần nội dung
 	+ Chi tiết, thông tin, địa chỉ, liên hệ, giao hàng và những thông tin khác được cập nhật dưới phần footer
-
+#### Header
 ![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/header.png)
-
+#### Content
 ![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/show.png)
-
+### Footer
 ![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/footer.png)
 
 - Chọn mua hàng
