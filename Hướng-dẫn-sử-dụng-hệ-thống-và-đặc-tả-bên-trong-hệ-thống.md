@@ -59,7 +59,7 @@ Thêm catalog:
 
 Chi tiết hàng ở website:
 
-![alt text])(https://github.com/NguyenHoangQuan2503/images/blob/master/detail_product.PNG)
+![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/detail_product.PNG)
 
 - ### Tùy chỉnh sản phẩm
 ![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/edit_product.PNG)
