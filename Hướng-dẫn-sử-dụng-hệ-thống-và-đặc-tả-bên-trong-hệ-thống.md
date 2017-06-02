@@ -52,4 +52,14 @@
 	+ B1: Vào mục thêm sản phẩm
 	+ B2: Chọn thể loại, chọn nhãn hiệu, điền tên sản phẩm, chọn giá, chọn khuyến mãi, upload hình ảnh, chọn size, chọn màu,...
 	+ B3: Thêm sản phẩm thành công
+
+Thêm catalog:
+
+![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/Add-catalog.PNG)
+
+Chi tiết hàng ở website:
+
+![alt text])(https://github.com/NguyenHoangQuan2503/images/blob/master/detail_product.PNG)
+
 - ### Tùy chỉnh sản phẩm
+![alt text](https://github.com/NguyenHoangQuan2503/images/blob/master/edit_product.PNG)
